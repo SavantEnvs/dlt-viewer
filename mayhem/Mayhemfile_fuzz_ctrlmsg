@@ -1,0 +1,9 @@
+project: savantenvs/dlt-viewer
+target: fuzz_ctrlmsg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ctrlmsg/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ctrlmsg
+    libfuzzer: true
+    timeout: 10
