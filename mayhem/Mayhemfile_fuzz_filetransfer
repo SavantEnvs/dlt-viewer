@@ -1,0 +1,9 @@
+project: savantenvs/dlt-viewer
+target: fuzz_filetransfer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_filetransfer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_filetransfer
+    libfuzzer: true
+    timeout: 10
